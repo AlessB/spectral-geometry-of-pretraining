@@ -1,0 +1,38 @@
+{
+ "passed": true,
+ "report": [
+  {
+   "layer": 23,
+   "view": "tok",
+   "n_bands": 46,
+   "passing": [
+    {
+     "b0": 1,
+     "b1": 5,
+     "R": 0.3508343511836362,
+     "R_learned": 0.3446674642835695,
+     "F": 0.19363097961414358,
+     "S_self": NaN
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "view": "mean",
+   "n_bands": 44,
+   "passing": []
+  },
+  {
+   "layer": 16,
+   "view": "tok",
+   "n_bands": 45,
+   "passing": []
+  },
+  {
+   "layer": 16,
+   "view": "mean",
+   "n_bands": 49,
+   "passing": []
+  }
+ ]
+}

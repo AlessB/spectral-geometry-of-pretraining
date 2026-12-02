@@ -1,0 +1,6 @@
+id,test,value,threshold,verdict
+Q0,"quality gate: all 51 measurements and a quiet baseline (SD <= 1.0, median >= 12)","7 complete, 7 quiet of 7",>= 6 of 7 each,PASS
+D1,decoupling clock: Spearman rank correlation of decoupling step and collapse onset,0.29,>= 0.71,FAIL
+D2,order: collapse onset later than decoupling,6 of 7,>= 6 of 7,PASS
+D3,lag between 10000 and 45000 steps,5 of 7,>= 5 of 7,PASS
+D4,schedule clock (rival of D1): SD of onsets below SD of lags,"SD onset 14176, SD lag 15100",SD onset < SD lag,PASS

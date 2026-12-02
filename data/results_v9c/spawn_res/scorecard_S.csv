@@ -1,0 +1,8 @@
+id,test,value,threshold,verdict
+S0,"instrument: GPU rounding alone (same-order control) is small next to a new order; both made at 64, read at 1064",control 0.057 vs reshuffled copy 0.083 (share 0.68),share <= 0.3,FAIL
+S0b,"instrument, late: the same for copies made at 1000, read at 2000",control 0.048 vs reshuffled copy 0.112 (share 0.43),share <= 0.3,FAIL
+S1,later copies stay closer at equal horizon (attention writes),"Spearman -0.30 (k=0: 0.133, k=64: 0.083, k=256: 0.110, k=512: 0.060, k=1000: 0.112)",<= -0.9,FAIL
+S2,copy made at step 0 ends this fraction of a seed's distance at 2000,0.34,between 0.2 and 0.7,PASS
+S3,"commit step k* (first copy at most half as far as the step-0 copy, equal horizon) is after 256",k* = 512 (half of the step-0 copy's 0.133 = 0.067; noise floor 0.057),">= 512, and step-0 copy >= 4 x floor",NOT SCORABLE
+S4,the previous-token block (attention 2) has committed more than blocks 3-5 by step 512,block 2 0.051 vs blocks 3-5 0.082,block 2 < blocks 3-5,PASS
+info,"two independent reshuffles of the same copy, equal horizon (not scored)",k=0: 0.133 and 0.113 (apart 0.020); k=512: 0.060 and 0.101 (apart 0.041); smallest step between neighbouring k in S1: 0.027,a difference between two k is only meaningful if it is larger than 'apart',-

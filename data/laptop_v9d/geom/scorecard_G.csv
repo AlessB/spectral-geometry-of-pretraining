@@ -1,0 +1,7 @@
+id,test,value,threshold,verdict
+T0,instrument: the loss pattern sits on the smooth modes of the final stream far more than a shuffled loss does,60 of 60 checkpoints with z > 5.0 (smallest z 24.0),all,PASS
+W1,"the loss becomes a smoother signal on the stream graph with depth (step 143000, 160M)",1 of 7 runs with Spearman >= 0.8 (data-seed1 0.77; data-seed2 0.73; data-seed3 0.75; seed0 0.71; seed1 0.76; weight-seed1c 0.79; weight-seed2c 0.80),at least 6 runs,FAIL
+C1,"memory of the start in the attention writes, by spectral gap nu_2 (steps [4000, 8000])",same-start distance 0.199 / new-start distance 0.381 = 0.52,ratio <= 0.8,PASS
+W2,"memory of the start in the attention writes, by wavelet energies of the loss (steps [4000, 8000])",same-start distance 0.148 / new-start distance 0.386 = 0.38,ratio <= 0.8,PASS
+H1,"memory of the start in the attention writes, by persistent homology (H0 and H1 totals, longest H1 bar) (steps [4000, 8000])",same-start distance 0.476 / new-start distance 0.721 = 0.66,ratio <= 0.8,PASS
+B1,behaviour: per-token losses at step 143000 are no closer to seed 0's for same-start runs than for new-start runs,"correlation with seed 0: same start 0.965, new start 0.963 (gap +0.001)",|gap| <= 0.02,PASS

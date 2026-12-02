@@ -1,0 +1,57 @@
+slug,label,step,nu2
+data-seed1,data-seed 1,2000,0.7943
+data-seed1,data-seed 1,4000,0.804
+data-seed1,data-seed 1,8000,0.7888
+data-seed1,data-seed 1,16000,0.7818
+data-seed1,data-seed 1,33000,0.7877
+data-seed1,data-seed 1,63000,0.8014
+data-seed1,data-seed 1,103000,0.746
+data-seed1,data-seed 1,143000,0.2046
+data-seed2,data-seed 2,2000,0.7859
+data-seed2,data-seed 2,4000,0.8059
+data-seed2,data-seed 2,8000,0.7942
+data-seed2,data-seed 2,16000,0.7769
+data-seed2,data-seed 2,33000,0.7892
+data-seed2,data-seed 2,63000,0.7964
+data-seed2,data-seed 2,103000,0.6697
+data-seed2,data-seed 2,143000,0.0389
+data-seed3,data-seed 3,2000,0.7889
+data-seed3,data-seed 3,4000,0.8002
+data-seed3,data-seed 3,8000,0.7944
+data-seed3,data-seed 3,16000,0.781
+data-seed3,data-seed 3,33000,0.792
+data-seed3,data-seed 3,63000,0.8057
+data-seed3,data-seed 3,103000,0.7281
+data-seed3,data-seed 3,143000,0.2721
+seed0,seed 0 (original),2000,0.7118
+seed0,seed 0 (original),4000,0.6761
+seed0,seed 0 (original),8000,0.7612
+seed0,seed 0 (original),16000,0.7683
+seed0,seed 0 (original),33000,0.7603
+seed0,seed 0 (original),63000,0.7633
+seed0,seed 0 (original),103000,0.3329
+seed0,seed 0 (original),143000,0.0322
+seed1,seed 1,2000,0.7895
+seed1,seed 1,4000,0.8027
+seed1,seed 1,8000,0.7973
+seed1,seed 1,16000,0.7921
+seed1,seed 1,33000,0.7955
+seed1,seed 1,63000,0.8046
+seed1,seed 1,103000,0.6063
+seed1,seed 1,143000,0.2289
+weight-seed1c,weight-seed 1c,2000,0.7378
+weight-seed1c,weight-seed 1c,4000,0.7605
+weight-seed1c,weight-seed 1c,8000,0.8037
+weight-seed1c,weight-seed 1c,16000,0.804
+weight-seed1c,weight-seed 1c,33000,0.8005
+weight-seed1c,weight-seed 1c,63000,0.8038
+weight-seed1c,weight-seed 1c,103000,0.6389
+weight-seed1c,weight-seed 1c,143000,0.2563
+weight-seed2c,weight-seed 2c,2000,0.7351
+weight-seed2c,weight-seed 2c,4000,0.766
+weight-seed2c,weight-seed 2c,8000,0.7979
+weight-seed2c,weight-seed 2c,16000,0.7947
+weight-seed2c,weight-seed 2c,33000,0.7979
+weight-seed2c,weight-seed 2c,63000,0.8065
+weight-seed2c,weight-seed 2c,103000,0.7045
+weight-seed2c,weight-seed 2c,143000,0.2906

@@ -1,0 +1,7 @@
+id,test,value,threshold,verdict
+X1,"trunk peak: largest between-seed A_8 (final stream, steps >= 64) in [256, 2000]",21 of 21 pairs (peak steps [256]),>= 16,PASS
+X2,late drift: between-seed A_8 of the final stream lower at 143k than at 2k,13 of 21 pairs,>= 18,FAIL
+X3a,attention writes branch before the stream (mean curves over the 21 new pairs),"attention 4000, stream inf",attention < stream,PASS
+X3b,MLP writes branch before the stream,"MLP 78000, stream inf",MLP < stream,PASS
+X4,tubes: same seed 10k steps apart agrees more than two seeds at the same step (30k-80k),7 of 7 (seed3 0.97 vs 0.93; seed4 0.96 vs 0.92; seed5 0.96 vs 0.92; seed6 0.97 vs 0.92; seed7 0.94 vs 0.91; seed8 0.97 vs 0.93; seed9 0.97 vs 0.92),>= 6,PASS
+X5,"instrument: diffusion pseudotime rises from era to era (0-32, 64-256, 512-8k, after 8k) in each seed",10 of 10 (seed0 rises=True tau=0.40; seed1 rises=True tau=0.46; seed2 rises=True tau=0.47; seed3 rises=True tau=0.70; seed4 rises=True tau=0.50; seed5 rises=True tau=0.35; seed6 rises=True tau=0.30; seed7 rises=True tau=0.41; seed8 rises=True tau=0.47; seed9 rises=True tau=0.40),>= 9,PASS

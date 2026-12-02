@@ -1,0 +1,10 @@
+{
+ "64": {
+  "cos_other_seed": 0.046,
+  "length_ratio": 1.0
+ },
+ "512": {
+  "cos_other_seed": 0.0158,
+  "length_ratio": 1.0
+ }
+}

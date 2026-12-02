@@ -1,0 +1,6 @@
+id,test,value,threshold,verdict,note
+T1,stream velocity event step (t = 8): spread over 3 seeds <= 0.3 decades,70m: 2 of 7 (29%); 160m: 7 of 13 (54%); 410m: 12 of 25 (48%),>= 70% of layers in each size,FAIL,
+T2,"410M, layers 17-23, after 33k: largest stream velocity in (83k, 113k], loss change < 0.05","seed0: 6 of 7 layers, loss change 0.016; seed1: 3 of 7 layers, loss change 0.041; seed2: 3 of 7 layers, loss change 0.025",>= 4 of 7 layers in >= 2 of 3 seeds,FAIL,
+T3,induction half-change step within 0.3 decades of an attention-write velocity event,"7 of 9 runs (distances 0.25, 0.10, 0.11, 0.08, 0.07, 0.09, 0.21, 0.79, 0.70)",>= 6 of 9 runs,PASS,loose by construction: any of L layers may match
+T4,half-change step: loss on frequent next tokens earlier than on rare ones,9 of 9 runs,9 of 9 runs,PASS,
+T5,"median over layers of (stream velocity event - loss event), decades","6 of 9 runs > 0 (lags +2.90, +2.81, +1.89, +0.00, +0.60, -0.29, +0.89, +0.00, +0.89)",> 0 in >= 7 of 9 runs,FAIL,

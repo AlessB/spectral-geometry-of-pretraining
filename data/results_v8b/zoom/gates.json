@@ -1,0 +1,22 @@
+{
+ "16": {
+  "cos_released": 0.9911,
+  "length_ratio": 1.03
+ },
+ "64": {
+  "cos_released": 1.0017,
+  "length_ratio": 1.0
+ },
+ "256": {
+  "cos_released": 1.0036,
+  "length_ratio": 1.0
+ },
+ "512": {
+  "cos_released": 1.0034,
+  "length_ratio": 0.983
+ },
+ "1000": {
+  "cos_released": 0.9933,
+  "length_ratio": 0.986
+ }
+}

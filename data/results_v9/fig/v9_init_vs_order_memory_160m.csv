@@ -1,0 +1,199 @@
+step,part,source,memory
+0,attention writes,initial weights,0.113
+0,attention writes,data order,-0.0
+1,attention writes,initial weights,0.113
+1,attention writes,data order,-0.0
+2,attention writes,initial weights,0.113
+2,attention writes,data order,-0.0
+4,attention writes,initial weights,0.113
+4,attention writes,data order,-0.0
+8,attention writes,initial weights,0.112
+8,attention writes,data order,0.0
+16,attention writes,initial weights,0.1
+16,attention writes,data order,0.0
+32,attention writes,initial weights,0.052
+32,attention writes,data order,-0.0
+64,attention writes,initial weights,0.06
+64,attention writes,data order,-0.002
+128,attention writes,initial weights,0.138
+128,attention writes,data order,0.0
+256,attention writes,initial weights,0.15
+256,attention writes,data order,0.008
+512,attention writes,initial weights,0.225
+512,attention writes,data order,0.012
+1000,attention writes,initial weights,0.385
+1000,attention writes,data order,0.058
+2000,attention writes,initial weights,0.404
+2000,attention writes,data order,0.034
+3000,attention writes,initial weights,0.42
+3000,attention writes,data order,0.023
+4000,attention writes,initial weights,0.402
+4000,attention writes,data order,0.01
+6000,attention writes,initial weights,0.377
+6000,attention writes,data order,0.002
+8000,attention writes,initial weights,0.37
+8000,attention writes,data order,0.014
+10000,attention writes,initial weights,0.367
+10000,attention writes,data order,0.011
+13000,attention writes,initial weights,0.331
+13000,attention writes,data order,0.014
+18000,attention writes,initial weights,0.296
+18000,attention writes,data order,-0.009
+23000,attention writes,initial weights,0.252
+23000,attention writes,data order,-0.006
+33000,attention writes,initial weights,0.224
+33000,attention writes,data order,-0.021
+43000,attention writes,initial weights,0.198
+43000,attention writes,data order,-0.043
+53000,attention writes,initial weights,0.217
+53000,attention writes,data order,-0.047
+63000,attention writes,initial weights,0.21
+63000,attention writes,data order,-0.03
+73000,attention writes,initial weights,0.204
+73000,attention writes,data order,-0.083
+83000,attention writes,initial weights,0.189
+83000,attention writes,data order,0.013
+93000,attention writes,initial weights,0.21
+93000,attention writes,data order,-0.016
+103000,attention writes,initial weights,0.126
+103000,attention writes,data order,-0.05
+113000,attention writes,initial weights,0.098
+113000,attention writes,data order,-0.029
+123000,attention writes,initial weights,0.105
+123000,attention writes,data order,-0.043
+133000,attention writes,initial weights,0.113
+133000,attention writes,data order,-0.017
+143000,attention writes,initial weights,0.171
+143000,attention writes,data order,-0.004
+0,MLP writes,initial weights,0.209
+0,MLP writes,data order,-0.0
+1,MLP writes,initial weights,0.209
+1,MLP writes,data order,-0.0
+2,MLP writes,initial weights,0.209
+2,MLP writes,data order,-0.0
+4,MLP writes,initial weights,0.207
+4,MLP writes,data order,-0.0
+8,MLP writes,initial weights,0.208
+8,MLP writes,data order,0.0
+16,MLP writes,initial weights,0.221
+16,MLP writes,data order,-0.0
+32,MLP writes,initial weights,0.246
+32,MLP writes,data order,0.0
+64,MLP writes,initial weights,0.255
+64,MLP writes,data order,0.0
+128,MLP writes,initial weights,0.171
+128,MLP writes,data order,-0.02
+256,MLP writes,initial weights,0.127
+256,MLP writes,data order,0.012
+512,MLP writes,initial weights,0.159
+512,MLP writes,data order,0.017
+1000,MLP writes,initial weights,0.238
+1000,MLP writes,data order,0.016
+2000,MLP writes,initial weights,0.243
+2000,MLP writes,data order,0.01
+3000,MLP writes,initial weights,0.239
+3000,MLP writes,data order,0.003
+4000,MLP writes,initial weights,0.227
+4000,MLP writes,data order,-0.017
+6000,MLP writes,initial weights,0.25
+6000,MLP writes,data order,0.017
+8000,MLP writes,initial weights,0.242
+8000,MLP writes,data order,0.014
+10000,MLP writes,initial weights,0.216
+10000,MLP writes,data order,-0.018
+13000,MLP writes,initial weights,0.233
+13000,MLP writes,data order,-0.009
+18000,MLP writes,initial weights,0.203
+18000,MLP writes,data order,-0.011
+23000,MLP writes,initial weights,0.202
+23000,MLP writes,data order,-0.01
+33000,MLP writes,initial weights,0.132
+33000,MLP writes,data order,-0.02
+43000,MLP writes,initial weights,0.148
+43000,MLP writes,data order,-0.008
+53000,MLP writes,initial weights,0.079
+53000,MLP writes,data order,-0.012
+63000,MLP writes,initial weights,0.155
+63000,MLP writes,data order,0.051
+73000,MLP writes,initial weights,0.138
+73000,MLP writes,data order,0.01
+83000,MLP writes,initial weights,0.14
+83000,MLP writes,data order,0.015
+93000,MLP writes,initial weights,0.108
+93000,MLP writes,data order,0.015
+103000,MLP writes,initial weights,0.025
+103000,MLP writes,data order,-0.052
+113000,MLP writes,initial weights,0.012
+113000,MLP writes,data order,-0.006
+123000,MLP writes,initial weights,0.008
+123000,MLP writes,data order,-0.002
+133000,MLP writes,initial weights,0.03
+133000,MLP writes,data order,-0.002
+143000,MLP writes,initial weights,0.063
+143000,MLP writes,data order,0.005
+0,"stream, layers 1-12",initial weights,0.169
+0,"stream, layers 1-12",data order,0.0
+1,"stream, layers 1-12",initial weights,0.169
+1,"stream, layers 1-12",data order,0.0
+2,"stream, layers 1-12",initial weights,0.169
+2,"stream, layers 1-12",data order,0.0
+4,"stream, layers 1-12",initial weights,0.168
+4,"stream, layers 1-12",data order,0.0
+8,"stream, layers 1-12",initial weights,0.162
+8,"stream, layers 1-12",data order,0.0
+16,"stream, layers 1-12",initial weights,0.17
+16,"stream, layers 1-12",data order,-0.0
+32,"stream, layers 1-12",initial weights,0.22
+32,"stream, layers 1-12",data order,0.0
+64,"stream, layers 1-12",initial weights,0.261
+64,"stream, layers 1-12",data order,0.003
+128,"stream, layers 1-12",initial weights,0.169
+128,"stream, layers 1-12",data order,-0.027
+256,"stream, layers 1-12",initial weights,0.112
+256,"stream, layers 1-12",data order,0.007
+512,"stream, layers 1-12",initial weights,0.085
+512,"stream, layers 1-12",data order,0.001
+1000,"stream, layers 1-12",initial weights,0.113
+1000,"stream, layers 1-12",data order,0.023
+2000,"stream, layers 1-12",initial weights,0.089
+2000,"stream, layers 1-12",data order,0.004
+3000,"stream, layers 1-12",initial weights,0.086
+3000,"stream, layers 1-12",data order,0.037
+4000,"stream, layers 1-12",initial weights,0.081
+4000,"stream, layers 1-12",data order,0.008
+6000,"stream, layers 1-12",initial weights,0.126
+6000,"stream, layers 1-12",data order,0.006
+8000,"stream, layers 1-12",initial weights,0.168
+8000,"stream, layers 1-12",data order,0.007
+10000,"stream, layers 1-12",initial weights,0.17
+10000,"stream, layers 1-12",data order,-0.017
+13000,"stream, layers 1-12",initial weights,0.176
+13000,"stream, layers 1-12",data order,-0.017
+18000,"stream, layers 1-12",initial weights,0.157
+18000,"stream, layers 1-12",data order,-0.021
+23000,"stream, layers 1-12",initial weights,0.145
+23000,"stream, layers 1-12",data order,-0.018
+33000,"stream, layers 1-12",initial weights,0.11
+33000,"stream, layers 1-12",data order,-0.027
+43000,"stream, layers 1-12",initial weights,0.12
+43000,"stream, layers 1-12",data order,-0.001
+53000,"stream, layers 1-12",initial weights,0.08
+53000,"stream, layers 1-12",data order,-0.014
+63000,"stream, layers 1-12",initial weights,0.04
+63000,"stream, layers 1-12",data order,-0.025
+73000,"stream, layers 1-12",initial weights,0.045
+73000,"stream, layers 1-12",data order,-0.042
+83000,"stream, layers 1-12",initial weights,0.106
+83000,"stream, layers 1-12",data order,0.04
+93000,"stream, layers 1-12",initial weights,-0.017
+93000,"stream, layers 1-12",data order,-0.038
+103000,"stream, layers 1-12",initial weights,-0.018
+103000,"stream, layers 1-12",data order,-0.041
+113000,"stream, layers 1-12",initial weights,-0.011
+113000,"stream, layers 1-12",data order,0.009
+123000,"stream, layers 1-12",initial weights,-0.021
+123000,"stream, layers 1-12",data order,-0.005
+133000,"stream, layers 1-12",initial weights,0.001
+133000,"stream, layers 1-12",data order,-0.015
+143000,"stream, layers 1-12",initial weights,0.004
+143000,"stream, layers 1-12",data order,-0.007

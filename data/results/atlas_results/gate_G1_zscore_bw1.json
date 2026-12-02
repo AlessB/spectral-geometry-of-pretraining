@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "report": [
+  {
+   "layer": 23,
+   "view": "tok",
+   "n_bands": 52,
+   "passing": [
+    {
+     "b0": 1,
+     "b1": 5,
+     "R": 0.3384183188861491,
+     "R_learned": 0.32303561907190875,
+     "F": 0.0019722643282558813,
+     "S_self": NaN
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "view": "mean",
+   "n_bands": 45,
+   "passing": []
+  },
+  {
+   "layer": 16,
+   "view": "tok",
+   "n_bands": 40,
+   "passing": [
+    {
+     "b0": 10,
+     "b1": 14,
+     "R": 0.3480595200898085,
+     "R_learned": 0.3173270585207127,
+     "F": 0.19107841044227536,
+     "S_self": NaN
+    }
+   ]
+  },
+  {
+   "layer": 16,
+   "view": "mean",
+   "n_bands": 45,
+   "passing": []
+  }
+ ]
+}

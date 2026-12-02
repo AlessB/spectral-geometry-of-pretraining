@@ -1,0 +1,4 @@
+id,test,value,threshold,verdict
+P1,"step 512: max over attention writes of C(previous, first copy) >= 0.10 and induction gap < 0.1",9 of 9,>= 7 of 9,PASS
+P1b,same with the attention write of block 2 only,9 of 9,>= 7 of 9,PASS
+P2,max over attention writes of C(previous) higher at step 512 than at step 256,9 of 9,>= 7 of 9,PASS

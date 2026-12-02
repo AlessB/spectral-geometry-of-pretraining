@@ -1,0 +1,7 @@
+id,test,value,threshold,verdict
+V1,direction of the weight change at step 64: closer to released seed 0 than another released seed is,"cosine 1.0017 (another seed: 0.046); all gates {'16': {'cos_released': 0.9911, 'length_ratio': 1.03}, '64': {'cos_released': 1.0017, 'length_ratio': 1.0}, '256': {'cos_released': 1.0036, 'length_ratio': 1.0}, '512': {'cos_released': 1.0034, 'length_ratio': 0.983}, '1000': {'cos_released': 0.9933, 'length_ratio': 0.986}}",cosine > other seed + 0.1,PASS
+V2,probe loss within 0.10 of released seed 0 at every shared step,largest difference 0.041 at step 1000 (12 shared steps),<= 0.10,PASS
+B0-a,"positive control: C_140(current token, embedding) = 1 at every measurement",min 1.000,>= 0.98,PASS
+B0-b,control: no component shows an onset of C_140(next token) on the FIRST copy,0 of 19 components with an onset,0,PASS
+B1,"lead: onset of C_140(next token, second copy) in the primary component (attn3: largest value at the last step) at least 16 steps before the onset of the induction loss gap","geometry onset 600, loss onset 568 (gap threshold 0.074); final C 0.979",geometry onset <= loss onset - 16,FAIL
+B2,rare tokens: stream layer 3 on the 692 rare-next positions reaches half of its change in agreement with the released final geometry at least 16 steps before the rare-token loss reaches half of its drop,"geometry half-way at 64, loss half-way at 416; R from 0.057 to 0.253, loss from 11.04 to 5.74",geometry <= loss - 16,PASS

@@ -1,0 +1,61 @@
+slug,label,kind,made_at,step,d
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1100,0.0362
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1200,0.0772
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1300,0.0855
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1400,0.0878
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1500,0.076
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1600,0.0857
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1700,0.0763
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1800,0.0721
+k1000-new,"made at 1,000, new data order",reshuffled,1000,1900,0.0676
+k1000-new,"made at 1,000, new data order",reshuffled,1000,2000,0.1003
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1100,0.0024
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1200,0.0853
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1300,0.0421
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1400,0.0518
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1500,0.0536
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1600,0.0483
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1700,0.0481
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1800,0.0787
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,1900,0.0488
+k1000-same,"made at 1,000, same order (rounding only)",control,1000,2000,0.0524
+k64-new,"made at 64, new data order",reshuffled,64,100,0.0008
+k64-new,"made at 64, new data order",reshuffled,64,200,0.0078
+k64-new,"made at 64, new data order",reshuffled,64,300,0.011
+k64-new,"made at 64, new data order",reshuffled,64,400,0.0096
+k64-new,"made at 64, new data order",reshuffled,64,500,0.0169
+k64-new,"made at 64, new data order",reshuffled,64,600,0.0296
+k64-new,"made at 64, new data order",reshuffled,64,700,0.0479
+k64-new,"made at 64, new data order",reshuffled,64,800,0.0612
+k64-new,"made at 64, new data order",reshuffled,64,900,0.0553
+k64-new,"made at 64, new data order",reshuffled,64,1000,0.0735
+k64-new,"made at 64, new data order",reshuffled,64,1100,0.0909
+k64-new,"made at 64, new data order",reshuffled,64,1200,0.1459
+k64-new,"made at 64, new data order",reshuffled,64,1300,0.0904
+k64-new,"made at 64, new data order",reshuffled,64,1400,0.0886
+k64-new,"made at 64, new data order",reshuffled,64,1500,0.1002
+k64-new,"made at 64, new data order",reshuffled,64,1600,0.0783
+k64-new,"made at 64, new data order",reshuffled,64,1700,0.135
+k64-new,"made at 64, new data order",reshuffled,64,1800,0.1282
+k64-new,"made at 64, new data order",reshuffled,64,1900,0.1176
+k64-new,"made at 64, new data order",reshuffled,64,2000,0.133
+k64-same,"made at 64, same order (rounding only)",control,64,100,0.0
+k64-same,"made at 64, same order (rounding only)",control,64,200,0.0015
+k64-same,"made at 64, same order (rounding only)",control,64,300,0.0088
+k64-same,"made at 64, same order (rounding only)",control,64,400,0.0075
+k64-same,"made at 64, same order (rounding only)",control,64,500,0.0124
+k64-same,"made at 64, same order (rounding only)",control,64,600,0.0176
+k64-same,"made at 64, same order (rounding only)",control,64,700,0.0284
+k64-same,"made at 64, same order (rounding only)",control,64,800,0.033
+k64-same,"made at 64, same order (rounding only)",control,64,900,0.0387
+k64-same,"made at 64, same order (rounding only)",control,64,1000,0.0441
+k64-same,"made at 64, same order (rounding only)",control,64,1100,0.0574
+k64-same,"made at 64, same order (rounding only)",control,64,1200,0.077
+k64-same,"made at 64, same order (rounding only)",control,64,1300,0.0537
+k64-same,"made at 64, same order (rounding only)",control,64,1400,0.072
+k64-same,"made at 64, same order (rounding only)",control,64,1500,0.1152
+k64-same,"made at 64, same order (rounding only)",control,64,1600,0.0807
+k64-same,"made at 64, same order (rounding only)",control,64,1700,0.0804
+k64-same,"made at 64, same order (rounding only)",control,64,1800,0.0657
+k64-same,"made at 64, same order (rounding only)",control,64,1900,0.1453
+k64-same,"made at 64, same order (rounding only)",control,64,2000,0.073

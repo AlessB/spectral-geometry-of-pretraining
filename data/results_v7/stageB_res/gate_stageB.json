@@ -1,0 +1,11 @@
+{
+ "teacher_checkpoint": 143000,
+ "teacher_layer": 14,
+ "teacher_surplus": 0.3153603679860006,
+ "teacher_R": 0.7057867632526644,
+ "free_control_layer": 1,
+ "free_control_F": 0.8342025510002585,
+ "surplus_final_best": 0.3153603679860006,
+ "surplus_83k_best": 0.2973494426609755,
+ "rule": "layer maximising top-band R - F with R >= 0.6 and seed 0 typical; final unless the surplus (>= 0.2) exists only at 83k; control = early layer (<= depth/3) with highest F"
+}

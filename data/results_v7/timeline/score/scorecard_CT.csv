@@ -1,0 +1,10 @@
+id,test,value,threshold,verdict,note
+C1,"final, A_8: stream after block l minus attention write of block l > 0",70m: 6 of 6 (100%); 160m: 8 of 12 (67%); 410m: 23 of 24 (96%),">= 75% of layers in each of 70M, 160M, 410M",FAIL,
+C2,"final: depth of the lowest A_8 among attention writes, (l + 0.5) / L","160m: block 7 of 12, depth 0.62 (l/(L-1) = 0.64); 410m: block 22 of 24, depth 0.94 (l/(L-1) = 0.96)","in [0.4, 0.8] for 160M and 410M",FAIL,
+C3,"final, stream: A_32 - A_2 > 0",7 of 45 (16%),">= 80% of (size, layer) pairs",FAIL,
+C4,"final, novelty at t = 8: MLP write minus attention write > 0 (seed mean)",70m: 0 of 6 (0%); 160m: 0 of 12 (0%); 410m: 1 of 24 (4%),>= 60% of layers in each size,FAIL,
+T1,stream velocity event step (t = 8): spread over 3 seeds <= 0.3 decades,70m: 2 of 7 (29%); 160m: 7 of 13 (54%); 410m: 12 of 25 (48%),>= 70% of layers in each size,FAIL,
+T2,"410M, layers 17-23, after 33k: largest stream velocity in (83k, 113k], loss change < 0.05","seed0: 6 of 7 layers, loss change 0.016; seed1: 3 of 7 layers, loss change 0.041; seed2: 3 of 7 layers, loss change 0.025",>= 4 of 7 layers in >= 2 of 3 seeds,FAIL,
+T3,induction half-change step within 0.3 decades of an attention-write velocity event,"7 of 17 runs (distances nan, nan, nan, nan, 0.25, 0.10, 0.11, nan, nan, nan, nan, 0.08, 0.07, 0.09, 0.21, 0.79, 0.70)",>= 6 of 9 runs,n/a,loose by construction: any of L layers may match
+T4,half-change step: loss on frequent next tokens earlier than on rare ones,9 of 9 runs,9 of 9 runs,n/a,
+T5,"median over layers of (stream velocity event - loss event), decades","6 of 17 runs > 0 (lags +nan, +nan, +nan, +nan, +2.90, +2.81, +1.89, +nan, +nan, +nan, +nan, +0.00, +0.60, -0.29, +0.89, +0.00, +0.89)",> 0 in >= 7 of 9 runs,n/a,

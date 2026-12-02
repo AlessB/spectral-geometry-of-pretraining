@@ -1,0 +1,5 @@
+id,test,value,threshold,verdict
+R1,"init memory early: D > max B at step 256, final stream","2 of 3 (D [0.972, 0.982, 0.98], max B 0.974)",3 of 3,FAIL
+R2,init memory fades: mean (D - B) of the stream at 8000 <= half its value at 256,0.168 vs 0.112,<= 0.5 x early,FAIL
+R3,order memory small: mean (W - B) of the stream at step 143000,-0.007,<= 0.05,PASS
+R4,init memory still present at step 143000: mean (D - B) of the stream,0.004,> 0.02,FAIL

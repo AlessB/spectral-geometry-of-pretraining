@@ -1,0 +1,63 @@
+\documentclass[9.5pt]{extarticle}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{microtype}
+\usepackage[letterpaper,margin=0.6in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage[font=footnotesize,labelformat=empty,skip=2pt]{caption}
+\usepackage[colorlinks=true,urlcolor=blue!50!black]{hyperref}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\head}[1]{\vspace{5pt}{\sffamily\bfseries #1}\par\vspace{1pt}}
+\begin{document}
+{\sffamily\bfseries\LARGE Spectral geometry of LLM pre-training}\par\vspace{2pt}
+{\small Selected work, autumn 2026 \quad\textbullet\quad code and data: \url{https://github.com/AlessB/spectral-geometry-of-pretraining}}\par
+\vspace{2pt}\hrule\vspace{4pt}
+\begin{multicols}{2}
+\head{Question}
+\begin{itemize}
+\item Two language models trained the same way from different random seeds reach the same loss. Are they the same inside, and when is that decided?
+\end{itemize}
+\head{Method}
+\begin{itemize}
+\item Spectral graph theory on 2{,}048 probe tokens: one diffusion operator per component and checkpoint, compared across seeds and steps.
+\item Released Pythia checkpoints (70M to 410M, 10 seeds, 154 steps) and my own re-runs.
+\item Every test fixed before the data was read: 81 tests, 56 passed, failures reported.
+\end{itemize}
+\columnbreak
+\head{Findings}
+\begin{itemize}
+\item Seeds share one early trunk, then part ways block by block.
+\item What separates two seeds is the initial weights; the data order adds almost nothing.
+\item Early training is chaotic but bounded: GPU rounding alone moves a run two-thirds as far as a new data order.
+\item The start is remembered inside the network, not in which tokens the model gets right.
+\end{itemize}
+\head{From physics}
+\begin{itemize}
+\item Modes, spectra and perturbation tests, applied to a network during training.
+\end{itemize}
+\end{multicols}
+\vspace{-4pt}
+\begin{figure}[h!]\centering
+\includegraphics[width=\textwidth]{figures/fig1_trajectories_3d.png}
+\caption{Ten seeds of Pythia-70M through training (154 checkpoints each). Close dots = nearly the same internal geometry. Grey: shared trunk (steps below 512); one colour per seed after. (a, b) 2-D PHATE map lifted by training step; (c) 3-D PHATE map.}
+\end{figure}
+\vspace{-10pt}
+\begin{figure}[h!]\centering
+\begin{minipage}[c]{0.44\textwidth}\centering
+\includegraphics[width=\linewidth]{figures/fig4_init_vs_order.png}
+\caption{Initial weights are remembered; data order is not (160M).}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.54\textwidth}\centering
+\includegraphics[width=\linewidth]{figures/fig6_valley_3d.png}
+\caption{Loss between two runs through training: same start (left), different starts (right).}
+\end{minipage}
+\end{figure}
+\end{document}

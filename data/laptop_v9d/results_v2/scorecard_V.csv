@@ -1,0 +1,9 @@
+id,test,value,threshold,verdict
+V0,instrument: a checkpoint paired with itself has barrier 0,largest |B| 0.00000 over 9 self-pairs,< 0.001,PASS
+V0c,instrument (added 30 Nov 2026 after a loading fault): every checkpoint scores a trained-model loss,largest end loss 3.483,< 6.0,PASS
+V1,160M same-init pairs at step 2000 are in one valley,3 of 6 below 0.05 (largest 0.071),all below 0.05,FAIL
+V2,70M different seeds at step 2000 are not in one valley,6 of 6 above 0.1 (smallest 5.461),all above 0.1,PASS
+V3,160M same-init pairs have left the shared valley by step 143000,mean barrier 5.099,> 0.1,PASS
+V4,same-init pairs have a lower barrier than new-init pairs at every step,"8 of 8 steps (same/new: 2000: 0.06/6.05, 4000: 0.25/6.57, 8000: 0.52/6.65, 16000: 0.86/6.88, 33000: 1.30/7.19, 63000: 1.97/7.30, 103000: 3.88/7.73, 143000: 5.10/11.53)",8 of 8,PASS
+V5,sharing only the data order does not lower the barrier (step 143000),same order 11.824 vs all new 11.233 (relative gap 0.05),relative gap <= 0.2,PASS
+V6,valley-exit step of the same-init pairs,4000,"in [16000, 33000, 63000]",FAIL

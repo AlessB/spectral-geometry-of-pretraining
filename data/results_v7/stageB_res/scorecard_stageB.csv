@@ -1,0 +1,24 @@
+id,test,value,threshold,verdict
+M1a,"410M final, layers 5-16: seed 0 neither min nor max RankMe and not lowest R_s",9 of 12,>= 10 of 12,FAIL
+M1b,"410M final, layers 5-16: two-cluster split of RankMe across main seeds",12 of 12,>= 6 of 12,PASS
+M2,"410M layer 23, R: largest change inside 10k steps / change 83k-113k",0.62,>= 0.6,PASS
+B1-L23,"410M layer 23, per seed: half-drop of O_s at or before half-drop of R_s (53k-113k)",5 of 7,>= 75% of seeds with both drops,FAIL
+B1-L20,"410M layer 20, per seed: half-drop of O_s at or before half-drop of R_s (53k-113k)",6 of 7,>= 75% of seeds with both drops,PASS
+B3/M6,410M per seed: mean logit-lens loss of layers 17-23 rises 83k->113k while the model loss falls,8 of 8,>= 75% of seeds,PASS
+M3,"410M at 83k, layers 11-16: top-band R - F >= 0.2",5 of 6,>= 4 of 6,PASS
+M4a,"final step, interior free of both boundaries (I < 0.25, O < 0.5): 1B (16 layers) narrower than 1.4B (24)",6 vs 17,1B < 1.4B,PASS
+M4b,"final step, 6-layer models (14M, 31M, 70M): no interior with R >= 0.7","14m:0.0,31m:0.0,70m:0.0",all 0,PASS
+B2,final step: input reach (first layer with I < 0.5) / depth falls with depth,-0.947,Spearman < 0,PASS
+M5,"k_crit (mutual kNN, largest cluster >= 0.5) by size, mid layer, final step (exploratory; null expected)",14m:3.57; 31m:3.71; 70m:3.67; 160m:4.47; 410m:3.56; 1b:3.62; 1.4b:3.55,read only,EXPLORATORY
+M7b,"410M at 8k: correlation length xi of seed differences along depth vs the matched-amplitude plain-accumulation null (same seeds, layers, tokens, mean overlap)","xi 1.96; null 5th pct 11.42, median 30.24",xi < null 5th pct: PASS; xi >= null median: FAIL; else UNDECIDED,PASS
+M7c,410M at 8k: ladder lambda1 / lambda2 of C over layers 1-23 vs the same null,"1.625; null 5th pct 2.951, median 3.683",ratio < null 5th pct: PASS (flat top); ratio >= null median: FAIL; else UNDECIDED,PASS
+M7d,8k: calibrated xi(410M) / calibrated xi(160M) (depth ratio 2; calibration = planted xi giving the observed estimate at the observed amplitude),1.379 (2.00 / 1.45),< 1.5 PASS (fixed length in layers); > 1.7 FAIL (scales with depth); else UNDECIDED,PASS
+M8b,"410M final, layers 17-23: R_obs - R_unobs (observed minus free part)",7 of 7 > 0; mean +0.494,> 0 in >= 5 of 7 and mean >= 0.05,PASS
+M8b-CCA,"410M final, layers 17-23: dimension-matched CCA, observed minus free part",7 of 7 > 0; mean +0.306,> 0 in >= 5 of 7,PASS
+M8c,"410M layers 17-23, 83k -> 143k: change in R_unobs minus change in R_obs (layer mean)",-0.148,<= -0.03 (the free part loses more agreement),PASS
+M8d,"410M 8k, layers 5-13: R_obs - R_unobs",9 of 9 > 0,> 0 in >= 7 of 9,PASS
+M9,"top-eigenvalue share (seed mean, last quarter of layers), 143k / 8k",70m 2.09; 160m 2.13; 410m 4.00; 1b 2.40; 1.4b 3.15,">= 1.5 in 70M, 160M, 410M and < 1.2 in 1B, 1.4B",FAIL
+M10a,"410M layers 17-23: DSE (t = 1, seed mean) at 113k vs 83k",lower at 113k in 7 of 7; mean change -0.366,lower in >= 5 of 7,PASS
+M10b,"410M layers 5-13: DSE (t = 1, seed mean) at 83k vs 8k",higher at 83k in 4 of 9; mean change -0.002,higher in >= 7 of 9,FAIL
+M10-t2,"side table, not scored: same two comparisons at t = 2",a: lower in 0 of 7; b: higher in 7 of 9,-,EXPLORATORY
+CHECK,R (top band) re-measured vs the Part 1 atlas at shared size/step/layer,max |diff| 0.0005 over 185 rows,< 0.02,PASS
